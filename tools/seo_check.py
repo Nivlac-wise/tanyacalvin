@@ -23,6 +23,7 @@ PAGES = {
     "asuransi-jiwa-medan": ("asuransi-jiwa-medan/index.html", "asuransi jiwa medan", 600),
     "asuransi-pendidikan": ("asuransi-pendidikan/index.html", "asuransi pendidikan", 600),
     "cara-memilih-asuransi-jiwa": ("cara-memilih-asuransi-jiwa/index.html", "cara memilih asuransi jiwa", 600),
+    "asuransi-ibu-rumah-tangga": ("asuransi-ibu-rumah-tangga/index.html", "asuransi ibu rumah tangga", 600),
     "tentang-calvin": ("tentang-calvin/index.html", "life planner", 500),
     "kontak": ("kontak/index.html", "whatsapp", 500),
 }

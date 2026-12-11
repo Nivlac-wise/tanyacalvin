@@ -37,7 +37,8 @@
     "target_query": "asuransi ibu rumah tangga medan",
     "desc": "Ibu rumah tangga tidak mencatat penghasilan, tapi hilangnya dia menghentikan pekerjaan perawatan yang nilainya besar. Ini cara menghitung proteksinya.",
     "angle": "Frame lewat nilai pekerjaan domestik yang hilang, bukan lewat 'tidak punya gaji'. Jaga semua angka sebagai estimasi berlabel, bukan tagihan resmi.",
-    "status": "queued",
+    "status": "published",
+    "published_at": "2026-12-11",
     "prioritas": 2
   },
   {
